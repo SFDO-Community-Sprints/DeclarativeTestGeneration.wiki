@@ -20,3 +20,11 @@ A button to run through all those metadata types and it creates apex class for a
 
 ### Req #5: Test Execution Limitation in Prod
 We need to think about how to put some limitations on running these test classes in Prod, they should still count towards the test coverage though.
+Suggestions:
+* Sophisticated log that lists created and updated records
+**Limitation to this:** 
+If the apex class is a test class it can't save data. And if it's not test class, then it will create real records and we will need to deal with cleaning out those records.
+* Have Apex classes that will create real records, and have a dedicated test user for running those classes. Then we can later delete all records created by that user as a cleanup efforts.
+Limitation to this: 
+We have to figure out a way to warn the Admin if it decides to use that dedicated testing user for other operations (like integration) because there will be a risk of removing real data.
+
