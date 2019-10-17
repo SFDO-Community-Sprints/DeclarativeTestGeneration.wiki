@@ -17,3 +17,6 @@ A button to run through all those metadata types and it creates apex class for a
 
 ### What should be displayed in the log?
 * 
+
+### Req #5: Test Execution Limitation in Prod
+We need to think about how to disable running these test classes in Prod, they should still count towards the test coverage though.
