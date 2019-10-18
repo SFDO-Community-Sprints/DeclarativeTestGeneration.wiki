@@ -5,7 +5,8 @@
     - Opportunity
        - This test flow creates an opp with Amount "1000" and verifies that the "Opportunity Size" field is set to 
          "Medium" 
-       - 0-999 = small, >=1001 = large
+       - The test flow is expected to show the error message, because we planted a bug that an opp with "1000" as "Amount" 
+         will have the "Opportunity Size" field set to blank instead of "Medium"
     - Test Flow - Account Update Process Builder
       - This test flow verifies that when the Phone field on an account is updated, all linked contacts' Phone fields 
         should be updated with that value.
