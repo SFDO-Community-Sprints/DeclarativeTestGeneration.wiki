@@ -1,3 +1,4 @@
 Welcome to the Declarative Test Generation wiki!
 Contents
 * [[Business Requirements|Business Requirements]]
+* [[Solution Components|Solution Components]]
