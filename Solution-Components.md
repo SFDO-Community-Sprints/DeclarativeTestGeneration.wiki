@@ -1,7 +1,8 @@
 ### Solution Components
 
 ## MVP
-- Sample Flow
+- Sample Flows
+    - Validation accept -> PB -> record update (opp.picklist based on opp.value)
 - Test Class Generator
 - Custom Metadata Type
   - Flow (Name, Built)
