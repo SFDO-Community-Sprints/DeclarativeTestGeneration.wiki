@@ -1,24 +1,25 @@
 This page is for listing the business requirements for the "Declarative Test Generation" idea. 
 
 ## Req #1: Needed Code
-Define the code that lives around the flow
+Create the code template that encapsulates the flow. (DONE)
+Create the code that will utilize the tooling API to generate new test classes for new test flows as needed.
 
 ## Req #2: Custom Metadata Types
 1. We need a custom metadata type, that will have a flow name and a checkbox to indicate if it was deployed (the apex test class) or not.
-2. Custom metadata type for assertions, it's a child of that first metadata type.
+2. Custom metadata type for the test class template that will be used to generate new test classes for new test flows as they are created.
 
 ## Req #3: Basic UI
 A button to run through all those metadata types and it creates apex class for all the flows and update that checkbox to indicate that the apex classes were written. 
 
-## Req #4: Test results log
+## Req #4: Test results log (may no longer be needed as test result output will be user friendly as long as test flow recommendations are followed)
 ### Where to store it?
-* option 1: a custom object and the log will be a record -> limiation: we're not sure if we can save persistent data out of a test class.
-* option 2: custom metadata
+* option 1: a custom object and the log will be a record -> limitation: we can't save persistent data out of a test class.
+* option 2: custom metadata ->: same limitation as option 1
 
 ### What should be displayed in the log?
-* 
+* TBD 
 
-### Req #5: Test Execution Limitation in Prod
+### Req #5: Test Execution Limitation in Prod (no longer needed)
 We need to think about how to put some limitations on running these test classes in Prod, they should still count towards the test coverage though.
 Suggestions:
 * Sophisticated log that lists created and updated records
