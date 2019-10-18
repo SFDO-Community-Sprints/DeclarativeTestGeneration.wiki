@@ -1,9 +1,15 @@
 ### Solution Components
 
 ## MVP
-- Sample Flows
-    - Validation accept -> PB -> record update (opp.picklist based on opp.dealsize)
+- Sample Test Flows
+    - Opportunity
+       - This test flow creates an opp with Amount "1000" and verifies that the "Opportunity Size" field is set to 
+         "Medium" 
        - 0-999 = small, >=1001 = large
+    - Test Flow - Account Update Process Builder
+      - This test flow verifies that when the Phone field on an account is updated, all linked contacts' Phone fields 
+        should be updated with that value.
+      - The flow variable result is a formula that the Apex class will read.
 - Test Class Generator
 - Custom Metadata Type
   - Flow (Name, Built)
