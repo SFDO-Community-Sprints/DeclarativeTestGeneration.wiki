@@ -2,7 +2,8 @@
 
 ## MVP
 - Sample Flows
-    - Validation accept -> PB -> record update (opp.picklist based on opp.value)
+    - Validation accept -> PB -> record update (opp.picklist based on opp.dealsize)
+       - 0-999 = small, >=1001 = large
 - Test Class Generator
 - Custom Metadata Type
   - Flow (Name, Built)
