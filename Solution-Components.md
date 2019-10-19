@@ -11,22 +11,21 @@
       - This test flow verifies that when the Phone field on an account is updated, all linked contacts' Phone fields 
         should be updated with that value.
       - The flow variable result is a formula that the Apex class will read.
-- Test Class Generator
+- Test Class Runner - grabs flows identified in metadata and runs them.
 - Custom Metadata Type
-  - Flow (Name, Built)
-  - Assertions (^Flow, Custom assert definition)
-- App
-    - Build Test from CMT
-  - Execute test from apex with TEST keyword?
+  - TestFlowRun (Api Name of the flow, run as profile)
+  - Assertions (done in the flow, store results to a 'results' variable for parsing by the underlying apex)
 
 ## Future Enhancements
-- Simple Assertions 
+- UI and tab for managing configuration - ideally, a user can manage all declarative tests in once place.  
+   - Create custom metadata records without dealing with clunky UI for creating and managing CMT records.
+   - Deploys apex test methods over the tooling api for newly created flows.
+
+- Underlying Apex cleanup - current approach to underlying test structure isn't ideal.
+  - Consider depreciating this and replaced with a button that dynamically generates and deploys an apex test class per custom metadata record over the ToolingAPI using the template metadata record.  
+  - Class template is provided in custom metadata in this repo.  This template can probably be streamlined so more of the work is offloaded to a helper method that's part of the underlying package.  
+- Template class and helper method need to better guarantee running user uniqueness (Username must be unique globally across test and production usernames).
+- Add an assert test if flow is active
+- Consider returning an sobject with typed properties to the underlying apex class to provide for greater flexibility communicating between flows and the underlying test classes.  
 - Sandbox mode (complex logging)
-  - identified test user (delete where created/modified = testuser)
-  - rollback for teardown
-    - evaluations stored in heap, rather than assertions (as would be used in test framework)
-    - rollback all DML at end of test flow to teardown test data, then write log, evaluations data an persist
-  - App
-    - Rebuild all tests from CMT
-    - Test definition/edit UI
-    - Selective test execution
+  
