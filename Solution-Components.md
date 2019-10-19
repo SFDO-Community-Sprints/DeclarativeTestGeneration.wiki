@@ -20,16 +20,13 @@
 
 ## Future Enhancements
 - UI and tab for managing configuration - ideally, a user can manage all declarative tests in once place.  
-      - Create custom metadata records without dealing with clunky UI for creating and managing CMT records.
-      - Deploys apex test methods over the tooling api for newly created flows.
+    - Create custom metadata records without dealing with clunky UI for creating and managing CMT records.
+    - Deploys apex test methods over the tooling api for newly created flows.
 - Underlying Apex cleanup - current approach to underlying apex test structure isn't ideal.
-      - Consider depreciating this and replacing it with a single test method, dynamically generated, appended to the test 
-        runner class, and named after the flow.  This will provide better readable results. 
-      - Class template is provided in custom metadata in this repo.  This template can probably be streamlined to become a 
-        method template that's similar to @IsTest methods in the current test runner class so more of the work is 
-        offloaded to a helper method that's part of the underlying package.  
-      - Template class and existing helper method need to better guarantee running user uniqueness (Username must be 
-        unique globally across test and production usernames).
+    - Consider depreciating this and replacing it with a single test method, dynamically generated, appended to the test runner class, and named after the flow.  This will provide better readable results. 
+    - Class template is provided in custom metadata in this repo.  This template can probably be streamlined to become a 
+method template that's similar to @IsTest methods in the current test runner class so more of the work is offloaded to a helper method that's part of the underlying package.  
+    - Template class and existing helper method need to better guarantee running user uniqueness (Username must be unique globally across test and production usernames).
 - Add an assert test if flow is active that displays a user-friendly warning that your test flow isn't active.
 - Consider returning an sobject from the flow with typed properties to provide for greater flexibility in communicating between flows and the underlying test classes.  
 - Sandbox or test mode to provide greater visibility into the operation of the test flow.  
