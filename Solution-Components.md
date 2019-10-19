@@ -1,5 +1,5 @@
 ### Solution Components
-- A testing flow - auto-launched, runs the system through the expected functionality, test/asserts expected results, returning success if all tests pass and/or an error message if a test condition failed.
+- A testing flow - auto-launched, runs the system through the expected functionality, test/asserts expected results, returning success if all tests pass or an error message if a test condition failed.
 - A custom metadata record (TestFlowRun) - that identifies the flow that should run, and identifies the profile that should be used to run the flow.
 - An apex test class that gets the name of the flow, runs it, and asserts the returned variable is a string equal to 'success'
 
